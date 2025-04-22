@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Application Form</title>
+</head>
+<body>
+<link rel="stylesheet" href="style.css">
+  <header>
+    <center><h1>JOB APPLICATION FORM</h1></center>
+  </header>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+
+    <label for="fullname"><h3>Full Name:</h3></label>
+    <input type="text" id="fullname" name="fullname" required />
+
+    <label for="email"><h3>Email Address:</h3></label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="phone"><h3>Phone Number:</h3></label>
+    <input type="tel" id="phone" name="phone" required />
+
+    <label for="dob"><h3>Date of Birth:</h3></label>
+    <input type="date" id="dob" name="dob" required />
+
+    <h3>Gender:</h3>
+    <input type="radio" id="male" name="gender" value="Male" />
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female" />
+    <label for="female">Female</label>
+    <input type="radio" id="other" name="gender" value="Other" />
+    <label for="other">Other</label>
+
+    <label for="position"><h3>Position Applying For:</h3></label>
+    <select id="position" name="position" required>
+      <option value="">-- Select --</option>
+      <option value="software developer">Software Developer</option>
+      <option value="data analyst">Data Analyst</option>
+      <option value="project manager">Project Manager</option>
+      <option value="hr manager">HR Manager</option>
+    </select>
+
+    <h3>Skills:</h3>
+
+    <input type="checkbox" id="java" name="skills" value="Java" />
+    <label for="java">Java</label>
+    <input type="checkbox" id="python" name="skills" value="Python" />
+    <label for="python">Python</label>
+    <input type="checkbox" id="react" name="skills" value="React" />
+    <label for="react">React</label>
+    <input type="checkbox" id="sql" name="skills" value="SQL" />
+    <label for="sql">SQL</label>
+
+    <h3>Upload Resume:</h3>
+    <input type="file" name="resume" id="resume" accept=".pdf,.doc,.docx" required />
+
+    <label for="coverletter"><h3>Cover Letter:</h3></label>
+    <textarea id="coverletter" name="coverletter" rows="5" cols="50" placeholder="Type your cover letter here..." required></textarea>
+    <br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
